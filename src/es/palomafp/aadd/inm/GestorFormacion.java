@@ -56,12 +56,14 @@ public class GestorFormacion {
 		}
 		case "B": {
 			iFamiliaProfesionalDAO.eliminarFamiliaProfesional(codigoFamilia);
+			break;
 		}
 		case "M": {
 			FamiliaProfesional familiaProfesional =new FamiliaProfesional();
 			familiaProfesional.setCodigo(codigoFamilia);
 			familiaProfesional.setNombre(nombreFamilia);
 			iFamiliaProfesionalDAO.actualizarFamiliaProfesional(familiaProfesional);
+			break;			
 		}
 		}
 
