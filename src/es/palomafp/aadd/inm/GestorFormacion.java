@@ -16,8 +16,7 @@ import es.palomafp.aadd.inm.vo.FamiliaProfesional;
  */
 public class GestorFormacion {
 	public static void main(String[] args) {
-//		String operacion= args[0];
-		String operacion = "B";
+		String operacion= args[0];
 		String codigoFamilia = args[1];
 		String nombreFamilia = args[2];
 
